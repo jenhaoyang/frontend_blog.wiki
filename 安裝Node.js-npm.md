@@ -10,7 +10,7 @@ node -v
 
 安裝yarn
 ```
-
+sudo npm install -g yarn
 ```
 
 
